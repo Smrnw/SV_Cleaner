@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The SV Launcher palette: graphite and white, no accent colour on purpose. -->
+    <color name="bg">#FF16181C</color>
+    <color name="text">#FFFFFFFF</color>
+    <color name="text_dim">#B3FFFFFF</color>
+    <color name="text_faint">#66FFFFFF</color>
+    <color name="surface">#FF15171D</color>
+    <color name="surface_high">#FF1F2228</color>
+    <color name="logo_tile">#FF24272D</color>
+    <color name="ring_track">#1FFFFFFF</color>
+
+    <dimen name="screen_pad">48dp</dimen>
+    <dimen name="side_panel_hairline_inset">339dp</dimen>
+    <dimen name="side_panel_width">340dp</dimen>
+    <dimen name="tile_gap">12dp</dimen>
+
+    <style name="Theme.SV" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/screen_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorAccent">@color/text</item>
+        <item name="android:alertDialogTheme">@style/Theme.SV.Dialog</item>
+    </style>
+
+    <!-- Dialogs: a graphite card, white marks and buttons. -->
+    <style name="Theme.SV.Dialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+        <item name="android:colorBackground">@color/surface_high</item>
+        <item name="android:colorAccent">@color/text</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_dim</item>
+    </style>
+
+    <!-- Settings: a panel docked to the right over the dimmed main screen. -->
+    <style name="Theme.SV.Panel">
+        <item name="android:windowIsTranslucent">true</item>
+        <!-- The panel paints its own background (see settings.xml). -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.35</item>
+        <item name="android:windowAnimationStyle">@style/PanelAnimation</item>
+    </style>
+
+    <style name="PanelAnimation">
+        <item name="android:activityOpenEnterAnimation">@anim/panel_in</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@anim/panel_out</item>
+    </style>
+
+    <style name="Row">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="android:background">@drawable/row_bg</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+    <!-- The pill button of the SV Launcher wizard, one size up for the main action. -->
+    <style name="MainButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/button_bg</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:minWidth">200dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">32dp</item>
+        <item name="android:paddingEnd">32dp</item>
+        <item name="android:paddingTop">13dp</item>
+        <item name="android:paddingBottom">13dp</item>
+        <item name="android:textColor">@color/row_content</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <style name="RowTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/row_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="RowSummary">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textColor">@color/row_summary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+</resources>

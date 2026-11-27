@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing with the same key as SV Launcher. Looked up next to
+// settings.gradle first, then in the SV Launcher checkout beside this one
+// (D:\SV Launcher). Without either the release build gets the debug key.
+def keystoreFile = rootProject.file('keystore.properties')
+if (!keystoreFile.exists()) {
+    keystoreFile = new File(rootProject.projectDir.parentFile, 'SV Launcher/keystore.properties')
+}
+def keystore = new Properties()
+if (keystoreFile.exists()) {
+    keystoreFile.withInputStream { keystore.load(it) }
+}
+
+android {
+    namespace 'com.smrnw.svcleaner'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.smrnw.svcleaner'
+        minSdk 21
+        targetSdk 34
+        versionCode 100
+        versionName '1.0.0'
+    }
+
+    signingConfigs {
+        if (keystoreFile.exists()) {
+            release {
+                def store = new File(keystore['storeFile'])
+                if (!store.isAbsolute()) store = new File(keystoreFile.parentFile, keystore['storeFile'])
+                storeFile store
+                storePassword keystore['storePassword']
+                keyAlias keystore['keyAlias']
+                keyPassword keystore['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig keystoreFile.exists() ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    dependenciesInfo {
+        includeInApk false
+        includeInBundle false
+    }
+}
+
+// No dependencies on purpose, like SV Launcher: platform APIs only.

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen: graphite with a soft light from the top left, no wallpaper. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="315"
+        android:endColor="#FF101216"
+        android:startColor="#FF23262D"
+        android:type="linear" />
+</shape>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SV Cleaner</string>
+    <string name="settings">Settings</string>
+
+    <!-- Main screen -->
+    <string name="clean">Clean up</string>
+    <string name="cleaning">Cleaning…</string>
+    <string name="ring_ram">memory used</string>
+    <string name="ring_closed">apps closed</string>
+    <string name="ring_junk">deleting junk</string>
+    <string name="ring_done">freed</string>
+    <string name="title_ram">Memory is %d%% full</string>
+    <string name="title_high">Memory is almost full</string>
+    <string name="title_cleaning">Cleaning up</string>
+    <string name="title_done">Done</string>
+    <string name="details_ram">%1$s free of %2$s</string>
+    <string name="details_storage">Storage: %1$s free of %2$s</string>
+    <string name="details_cleaning">Closing apps that wait in the background. What is on the screen keeps running.</string>
+    <string name="details_cleaning_junk">Looking for junk and deleting it.</string>
+    <string name="progress_settle">Freeing memory…</string>
+    <string name="progress_junk">Deleting junk…</string>
+    <string name="result_memory">Freed %1$s of memory, %2$s</string>
+    <string name="result_memory_system">On this Android version memory is managed by the system</string>
+    <string name="result_junk">Deleted %s of junk</string>
+    <string name="result_nothing">Nothing to clean</string>
+    <string name="last_auto">automatically</string>
+    <string name="next_at">Next at %s</string>
+    <string name="cache_cleared">App caches cleared</string>
+    <string name="busy">An automatic cleaning is running right now</string>
+
+    <string name="tile_memory">Memory only</string>
+    <string name="tile_junk">Junk files</string>
+    <string name="tile_auto">Auto cleaning</string>
+    <string name="tile_exclusions">Exceptions</string>
+    <string name="memory_system">Managed by Android</string>
+    <plurals name="apps_background">
+        <item quantity="one">Up to %d app in the background</item>
+        <item quantity="other">Up to %d apps in the background</item>
+    </plurals>
+    <plurals name="apps_closed">
+        <item quantity="one">%d app closed</item>
+        <item quantity="other">%d apps closed</item>
+    </plurals>
+    <plurals name="apps_count">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+    <string name="junk_no_access">Needs file access</string>
+    <string name="junk_scanning">Searching…</string>
+    <string name="junk_found">Found %s</string>
+    <string name="junk_nothing">Clean</string>
+    <string name="junk_cache">app caches %s</string>
+    <string name="exclusions_off">None</string>
+    <string name="exclusions_title">Exceptions</string>
+    <string name="exclusions_dialog">Never close</string>
+    <string name="exclusions_none">There are no apps to choose from.</string>
+
+    <string name="junk_dialog">Delete junk</string>
+    <string name="junk_item">%1$s — %2$s</string>
+    <string name="junk_system_cache">Caches of all apps (Android asks)</string>
+    <string name="delete">Delete</string>
+    <string name="storage_screen">TV storage</string>
+    <string-array name="junk_categories">
+        <item>Thumbnails</item>
+        <item>Temporary files and logs</item>
+        <item>App caches on the storage</item>
+        <item>APK installers</item>
+    </string-array>
+
+    <string name="interval_dialog">Automatic cleaning</string>
+    <string-array name="intervals">
+        <item>Off</item>
+        <item>Every hour</item>
+        <item>Every 3 hours</item>
+        <item>Every 6 hours</item>
+        <item>Every 12 hours</item>
+        <item>Once a day</item>
+    </string-array>
+
+    <!-- The line in SV Launcher's top bar -->
+    <string name="line_never">Not cleaned yet</string>
+    <string name="line_checked">Checked · %s</string>
+    <string name="line_cleaned">Cleaned %1$s · %2$s</string>
+    <string name="line_ok">All good</string>
+    <string name="line_warn">Time to clean up</string>
+    <string name="line_high">Memory is full</string>
+    <string name="line_cleaning">Cleaning…</string>
+    <string name="toast_auto">SV Cleaner: freed %s</string>
+
+    <!-- Access -->
+    <string name="access_files_title">File access</string>
+    <string name="access_files_text">To find junk on the TV\'s storage (thumbnails, temporary files, APKs) SV Cleaner needs access to all files.</string>
+    <string name="access_usage_title">Usage access</string>
+    <string name="access_usage_text">With it SV Cleaner shows how much space the caches of apps take.</string>
+    <string name="access_secure_title">System settings</string>
+    <string name="access_secure_text">Faster animations make the interface feel quicker. Android lets an app change them only with a permission that is given once from a computer.</string>
+    <string name="access_adb">If the TV has no such screen, or the list on it is empty, run this on a computer with ADB:</string>
+    <string name="close">Close</string>
+    <string name="open_settings">Open settings</string>
+    <string name="granted">Allowed</string>
+    <string name="not_granted">Not allowed</string>
+    <string name="needs_adb">needs a permission</string>
+
+    <!-- Deep cleaning over ADB -->
+    <string name="row_adb">Deep cleaning (ADB)</string>
+    <string name="adb_on">On</string>
+    <string name="adb_off">Off</string>
+    <string name="adb_connecting">Connecting… If the TV asks \"Allow debugging?\", tick \"Always allow\" and press \"Allow\".</string>
+    <string name="adb_ready">Deep cleaning is on</string>
+    <string name="adb_no_port">Network debugging is off on this TV.\n\nTurn it on: Settings → About → press \"Build\" seven times, then under \"Developer options\" turn on \"USB debugging\" and \"Network debugging\" (ADB over network, port 5555).\n\nThen choose this item again.</string>
+    <string name="adb_rejected">The TV did not allow the connection. Choose the item again, tick \"Always allow\" and press \"Allow\".</string>
+    <string name="adb_tls">This TV uses \"Wireless debugging\" with a pairing code, which is not supported. Turn on plain network debugging (ADB over network, port 5555).</string>
+    <string name="adb_broken">Could not connect to the TV\'s ADB.</string>
+    <string name="result_adb_failed">ADB did not answer: closed the usual way</string>
+    <string name="result_try_adb">If hardly any memory is freed, turn on deep cleaning in the settings</string>
+
+    <!-- Settings -->
+    <string name="section_auto">Automatic cleaning</string>
+    <string name="section_clean">Cleaning</string>
+    <string name="section_speed">Speed</string>
+    <string name="section_launcher" translatable="false">SV Launcher</string>
+    <string name="section_access">Access</string>
+    <string name="section_about">About</string>
+    <string name="row_interval">Schedule</string>
+    <string name="row_threshold">Close apps</string>
+    <string name="row_auto_junk">Delete junk too</string>
+    <string name="row_toast">Message after cleaning</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="row_exclusions">Exceptions</string>
+    <string name="row_system">Preinstalled apps</string>
+    <string name="system_on">Close them too</string>
+    <string name="system_off">Leave alone</string>
+    <string name="system_warning">Preinstalled apps include the TV\'s own services: tuner, inputs, voice search. Closing them does no harm, but they start again soon, and that takes time. Close them anyway?</string>
+    <string name="row_junk">What counts as junk</string>
+    <string name="junk_categories_dialog">Count as junk</string>
+    <string name="row_storage">TV storage</string>
+    <string name="storage_summary">Clear caches app by app</string>
+    <string name="row_animations">Interface animations</string>
+    <string name="speed_dialog">Animations</string>
+    <string name="speed_failed">Could not change the animations.</string>
+    <string-array name="speed_levels">
+        <item>Normal</item>
+        <item>Fast (×0.5)</item>
+        <item>Off</item>
+    </string-array>
+    <string name="row_launcher">Next to the date</string>
+    <string name="launcher_dialog">Show in SV Launcher</string>
+    <string name="launcher_missing">SV Launcher is not installed</string>
+    <string-array name="launcher_modes">
+        <item>Shown</item>
+        <item>Hidden</item>
+    </string-array>
+    <string name="threshold_dialog">Close apps automatically</string>
+    <string-array name="thresholds">
+        <item>On every run</item>
+        <item>When over 60% is used</item>
+        <item>When over 70% is used</item>
+        <item>When over 80% is used</item>
+    </string-array>
+    <string name="row_files">File access</string>
+    <string name="row_usage">Usage access</string>
+    <string name="row_secure">System settings</string>
+    <string name="row_version">Version</string>
+</resources>

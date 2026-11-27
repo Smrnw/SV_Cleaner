@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings">Настройки</string>
+
+    <!-- Главный экран -->
+    <string name="clean">Очистить</string>
+    <string name="cleaning">Очистка…</string>
+    <string name="ring_ram">памяти занято</string>
+    <string name="ring_closed">закрыто</string>
+    <string name="ring_junk">удаляем мусор</string>
+    <string name="ring_done">освобождено</string>
+    <string name="title_ram">Память занята на %d%%</string>
+    <string name="title_high">Память почти заполнена</string>
+    <string name="title_cleaning">Идёт очистка</string>
+    <string name="title_done">Готово</string>
+    <string name="details_ram">Свободно %1$s из %2$s</string>
+    <string name="details_storage">Накопитель: свободно %1$s из %2$s</string>
+    <string name="details_cleaning">Закрываем приложения, которые ждут в фоне. То, что на экране, продолжает работать.</string>
+    <string name="details_cleaning_junk">Ищем и удаляем мусор.</string>
+    <string name="progress_settle">Освобождаем память…</string>
+    <string name="progress_junk">Удаляем мусор…</string>
+    <string name="result_memory">Освобождено %1$s памяти, %2$s</string>
+    <string name="result_memory_system">На этой версии Android памятью управляет система</string>
+    <string name="result_junk">Удалено %s мусора</string>
+    <string name="result_nothing">Чистить нечего</string>
+    <string name="last_auto">автоматически</string>
+    <string name="next_at">Следующая в %s</string>
+    <string name="cache_cleared">Кэш приложений очищен</string>
+    <string name="busy">Сейчас идёт автоматическая очистка</string>
+
+    <string name="tile_memory">Только память</string>
+    <string name="tile_junk">Мусор</string>
+    <string name="tile_auto">Автоочистка</string>
+    <string name="tile_exclusions">Исключения</string>
+    <string name="memory_system">Управляет Android</string>
+    <plurals name="apps_background">
+        <item quantity="one">В фоне до %d приложения</item>
+        <item quantity="few">В фоне до %d приложений</item>
+        <item quantity="many">В фоне до %d приложений</item>
+        <item quantity="other">В фоне до %d приложения</item>
+    </plurals>
+    <plurals name="apps_closed">
+        <item quantity="one">закрыто %d приложение</item>
+        <item quantity="few">закрыто %d приложения</item>
+        <item quantity="many">закрыто %d приложений</item>
+        <item quantity="other">закрыто %d приложения</item>
+    </plurals>
+    <plurals name="apps_count">
+        <item quantity="one">%d приложение</item>
+        <item quantity="few">%d приложения</item>
+        <item quantity="many">%d приложений</item>
+        <item quantity="other">%d приложения</item>
+    </plurals>
+    <string name="junk_no_access">Нужен доступ к файлам</string>
+    <string name="junk_scanning">Поиск…</string>
+    <string name="junk_found">Найдено %s</string>
+    <string name="junk_nothing">Чисто</string>
+    <string name="junk_cache">кэш приложений %s</string>
+    <string name="exclusions_off">Нет</string>
+    <string name="exclusions_title">Исключения</string>
+    <string name="exclusions_dialog">Никогда не закрывать</string>
+    <string name="exclusions_none">Нет приложений, которые можно выбрать.</string>
+
+    <string name="junk_dialog">Удалить мусор</string>
+    <string name="junk_item">%1$s — %2$s</string>
+    <string name="junk_system_cache">Кэш всех приложений (с запросом Android)</string>
+    <string name="delete">Удалить</string>
+    <string name="storage_screen">Хранилище</string>
+    <string-array name="junk_categories">
+        <item>Миниатюры</item>
+        <item>Временные файлы и журналы</item>
+        <item>Кэш приложений на накопителе</item>
+        <item>Установочные APK</item>
+    </string-array>
+
+    <string name="interval_dialog">Автоочистка</string>
+    <string-array name="intervals">
+        <item>Выключена</item>
+        <item>Каждый час</item>
+        <item>Каждые 3 часа</item>
+        <item>Каждые 6 часов</item>
+        <item>Каждые 12 часов</item>
+        <item>Раз в сутки</item>
+    </string-array>
+
+    <!-- Строка в верхней панели SV Launcher -->
+    <string name="line_never">Очистки ещё не было</string>
+    <string name="line_checked">Проверено · %s</string>
+    <string name="line_cleaned">Очищено %1$s · %2$s</string>
+    <string name="line_ok">Всё в порядке</string>
+    <string name="line_warn">Пора очистить</string>
+    <string name="line_high">Память заполнена</string>
+    <string name="line_cleaning">Идёт очистка…</string>
+    <string name="toast_auto">SV Cleaner: освобождено %s</string>
+
+    <!-- Доступ -->
+    <string name="access_files_title">Доступ к файлам</string>
+    <string name="access_files_text">Чтобы находить мусор на накопителе телевизора (миниатюры, временные файлы, APK), SV Cleaner нужен доступ ко всем файлам.</string>
+    <string name="access_usage_title">Доступ к статистике</string>
+    <string name="access_usage_text">С ним SV Cleaner показывает, сколько места занимает кэш приложений.</string>
+    <string name="access_secure_title">Системные настройки</string>
+    <string name="access_secure_text">Быстрые анимации делают интерфейс отзывчивее. Android разрешает приложению менять их только с разрешением, которое один раз выдаётся с компьютера.</string>
+    <string name="access_adb">Если на телевизоре нет такого экрана или список на нём пуст, выполните на компьютере с ADB:</string>
+    <string name="close">Закрыть</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="granted">Разрешён</string>
+    <string name="not_granted">Не разрешён</string>
+    <string name="needs_adb">нужно разрешение</string>
+
+    <!-- Глубокая очистка через ADB -->
+    <string name="row_adb">Глубокая очистка (ADB)</string>
+    <string name="adb_on">Включена</string>
+    <string name="adb_off">Выключена</string>
+    <string name="adb_connecting">Подключаемся… Если телевизор спросит «Разрешить отладку?», отметьте «Всегда разрешать» и нажмите «Разрешить».</string>
+    <string name="adb_ready">Глубокая очистка включена</string>
+    <string name="adb_no_port">На телевизоре выключена отладка по сети.\n\nВключите её: Настройки → Об устройстве → семь раз нажмите на «Сборка», затем в разделе «Для разработчиков» включите «Отладка по USB» и «Отладка по сети» (ADB по сети, порт 5555).\n\nЗатем снова выберите этот пункт.</string>
+    <string name="adb_rejected">Телевизор не разрешил подключение. Выберите пункт ещё раз и в вопросе «Разрешить отладку?» отметьте «Всегда разрешать» и нажмите «Разрешить».</string>
+    <string name="adb_tls">На телевизоре включена «Беспроводная отладка» с сопряжением по коду, она не поддерживается. Включите обычную отладку по сети (ADB по сети, порт 5555).</string>
+    <string name="adb_broken">Не удалось подключиться к ADB телевизора.</string>
+    <string name="result_adb_failed">ADB не ответил: закрыли обычным способом</string>
+    <string name="result_try_adb">Если память почти не освобождается, включите глубокую очистку в настройках</string>
+
+    <!-- Настройки -->
+    <string name="section_auto">Автоочистка</string>
+    <string name="section_clean">Очистка</string>
+    <string name="section_speed">Ускорение</string>
+    <string name="section_access">Доступ</string>
+    <string name="section_about">О приложении</string>
+    <string name="row_interval">Расписание</string>
+    <string name="row_threshold">Закрывать приложения</string>
+    <string name="row_auto_junk">Удалять и мусор</string>
+    <string name="row_toast">Сообщение после очистки</string>
+    <string name="on">Включено</string>
+    <string name="off">Выключено</string>
+    <string name="row_exclusions">Исключения</string>
+    <string name="row_system">Встроенные приложения</string>
+    <string name="system_on">Тоже закрывать</string>
+    <string name="system_off">Не трогать</string>
+    <string name="system_warning">Среди встроенных приложений есть службы самого телевизора: тюнер, входы, голосовой поиск. Закрывать их безопасно, но они скоро запускаются снова, и на это уходит время. Всё равно закрывать?</string>
+    <string name="row_junk">Что считать мусором</string>
+    <string name="junk_categories_dialog">Считать мусором</string>
+    <string name="row_storage">Хранилище телевизора</string>
+    <string name="storage_summary">Очистка кэша по приложениям</string>
+    <string name="row_animations">Анимации интерфейса</string>
+    <string name="speed_dialog">Анимации</string>
+    <string name="speed_failed">Не удалось изменить анимации.</string>
+    <string-array name="speed_levels">
+        <item>Обычные</item>
+        <item>Быстрые (×0,5)</item>
+        <item>Выключены</item>
+    </string-array>
+    <string name="row_launcher">Рядом с датой</string>
+    <string name="launcher_dialog">Показывать в SV Launcher</string>
+    <string name="launcher_missing">SV Launcher не установлен</string>
+    <string-array name="launcher_modes">
+        <item>Показывать</item>
+        <item>Не показывать</item>
+    </string-array>
+    <string name="threshold_dialog">Закрывать приложения автоматически</string>
+    <string-array name="thresholds">
+        <item>При каждом запуске</item>
+        <item>Если занято больше 60%</item>
+        <item>Если занято больше 70%</item>
+        <item>Если занято больше 80%</item>
+    </string-array>
+    <string name="row_files">Доступ к файлам</string>
+    <string name="row_usage">Доступ к статистике</string>
+    <string name="row_secure">Системные настройки</string>
+    <string name="row_version">Версия</string>
+</resources>
